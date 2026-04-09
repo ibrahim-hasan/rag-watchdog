@@ -1,0 +1,22 @@
+Company Policy: Remote Work Guidelines
+
+1. Eligibility
+All full-time employees who have completed their probation period (90 days) are eligible to apply for remote work arrangements. Contractors and part-time employees may request remote work on a case-by-case basis, subject to manager approval.
+
+2. Work Hours
+Remote employees are expected to maintain their regular work schedule and be available during core business hours (10:00 AM – 4:00 PM local time). Flexible scheduling outside core hours is permitted with manager approval.
+
+3. Communication
+Remote workers must be reachable via Slack and email during work hours. Video calls are required for team meetings and one-on-ones. Cameras should be on unless bandwidth issues prevent it.
+
+4. Equipment
+The company provides a laptop, monitor, and keyboard for remote workers. Employees are responsible for maintaining a reliable internet connection (minimum 50 Mbps download). IT support is available via the internal helpdesk portal.
+
+5. Security
+All company data must be accessed through the VPN. Personal devices should not be used to store company files. Two-factor authentication is mandatory for all company systems. Report any security incidents immediately to security@company.com.
+
+6. Performance
+Remote employees are evaluated using the same performance metrics as in-office staff. Weekly check-ins with managers are required. Quarterly reviews will assess both deliverables and collaboration effectiveness.
+
+7. Expenses
+The company reimburses up to $100/month for internet costs and $500 one-time for home office setup. Receipts must be submitted through the expense portal within 30 days.
